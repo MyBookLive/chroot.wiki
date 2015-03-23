@@ -15,7 +15,7 @@ MyBookLive:~#
 
 Lля чего выполните в консоли последовательно команды
 ```
-wget https://github.com/MyBookLive/chroot/raw/master/install.sh
+wget --no-check-certificate https://github.com/MyBookLive/chroot/raw/master/install.sh
 sh ./install.sh
 ```
 _Подсказка: в PuTTY можно вставлять скопированные в буфер обмена команды правой кн. мыши или сочетанием клавиш Shift+Ins._
