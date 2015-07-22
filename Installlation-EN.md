@@ -16,6 +16,7 @@ wget --no-check-certificate https://github.com/MyBookLive/chroot/raw/master/inst
 sh ./install.sh
 ```
 _Hint: You can copy-paste in PuTTY window by pressing [Ctrl]-[Ins] and [Shift]-[Ins] accordingly._
+
 Installation of Debian Wheezy base system will begin. This operation can take 20-40 minutes depending on NAS load and your internet bandwidth. After chroot install is complete, you can install [miniDLNA](http://sourceforge.net/projects/minidlna/) mediaserver or [Transmission](http://www.transmissionbt.com/) torrent client. Then, you can optionally run installed services without reboot.
 ## What's next?
 Usually, standart users don't need a lot of features and new DLNA-server and torrent client will be enough for usual needs. If you don't want to investigate the details of chroot environment, you can simply stop at this step. Both of DLNA and torrent client will properly start on NAS booting and will properly finith their work on NAS shutdown/reboot. To exit ssh console, simply enter `exit`.
