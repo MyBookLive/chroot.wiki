@@ -6,11 +6,15 @@ In order to install chroot you need an ssh access to your device. To enable this
 You can use any SSH client to connect to your device, such as [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html).  
 In the field `Host Name (or IP address)` input your device's hostname or ip (default for MyBook - `mybooklive`, for MyCloud - `mycloud`). Click Open button. On logon screen: username - `root`, password - `welc0me` (0 is a digit). _The password would be entered without echoing, don't be afraid._  
 If everything was fine, you'll see something like:  
-`MyBookLive:~#`
+```
+MyBookLive:~#
+```
 ## Download and execute chroot install script.
 Execute in ssh console window following commands:
-`wget --no-check-certificate https://github.com/MyBookLive/chroot/raw/master/install.sh
-sh ./install.sh`
+```
+wget --no-check-certificate https://github.com/MyBookLive/chroot/raw/master/install.sh
+sh ./install.sh
+```
 _Hint: You can copy-paste in PuTTY window by pressing [Ctrl]-[Ins] and [Shift]-[Ins] accordingly._
 Installation of Debian Wheezy base system will begin. This operation can take 20-40 minutes depending on NAS load and your internet bandwidth. After chroot install is complete, you can install [miniDLNA](http://sourceforge.net/projects/minidlna/) mediaserver or [Transmission](http://www.transmissionbt.com/) torrent client. Then, you can optionally run installed services without reboot.
 ## What's next?
